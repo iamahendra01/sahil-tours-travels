@@ -1,0 +1,753 @@
+/* Sahil Tour and Travels - shared additions (palette from reference: green #174f31, orange #f56845) */
+:root {
+    --sv-green: #174f31;
+    --sv-orange: #f56845;
+    --sv-dark: #222806;
+    --sv-light: #f7f9f6
+}
+
+html {
+    -webkit-text-size-adjust: 100%
+}
+
+@media (prefers-reduced-motion:no-preference) {
+    html {
+        scroll-behavior: smooth
+    }
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    overflow-x: hidden
+}
+
+img,
+video,
+iframe {
+    max-width: 100%
+}
+
+.sv-logo {
+    display: block;
+    height: 50px;
+    width: auto
+}
+
+.nev-logo svg {
+    width: 215px;
+    height: auto
+}
+
+.nv-footer-logo svg {
+    width: 230px;
+    height: auto
+}
+
+/* vehicle photos: show the whole vehicle, never cropped */
+.nv-fleet-image {
+    background: #eef2ec
+}
+
+.nv-fleet-image img {
+    object-fit: contain !important;
+    object-position: center
+}
+
+/* page banner */
+.sv-banner {
+    position: relative;
+    background: linear-gradient(120deg, rgba(8, 25, 17, .92), rgba(23, 79, 49, .82)), url(../images/1.jpg) center/cover;
+    color: #fff;
+    padding: 72px 20px 64px;
+    text-align: center
+}
+
+.sv-banner h1 {
+    margin: 0 0 10px;
+    font-size: 40px;
+    font-weight: 700;
+    color: #fff
+}
+
+.sv-banner h1 span {
+    color: var(--sv-orange)
+}
+
+.sv-banner p {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.7;
+    color: #e3ece5
+}
+
+.sv-crumbs {
+    margin-top: 16px;
+    font-size: 13px;
+    letter-spacing: .5px
+}
+
+.sv-crumbs a {
+    color: #ffd9cf;
+    text-decoration: none
+}
+
+/* sections */
+.sv-section {
+    padding: 72px 0;
+    background: #fff
+}
+
+.sv-section.alt {
+    background: var(--sv-light)
+}
+
+.sv-wrap {
+    width: 92%;
+    max-width: 1200px;
+    margin: 0 auto
+}
+
+.sv-head {
+    text-align: center;
+    margin-bottom: 38px
+}
+
+.sv-head small {
+    display: block;
+    color: var(--sv-orange);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 12px;
+    margin-bottom: 8px
+}
+
+.sv-head h2 {
+    margin: 0 0 10px;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--sv-green)
+}
+
+.sv-head h2 span {
+    color: var(--sv-orange)
+}
+
+.sv-head p {
+    max-width: 640px;
+    margin: 0 auto;
+    color: #5f6b62;
+    line-height: 1.7
+}
+
+.sv-btn {
+    display: inline-block;
+    padding: 13px 26px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    border: 2px solid var(--sv-orange);
+    background: var(--sv-orange);
+    color: #fff;
+    cursor: pointer;
+    transition: transform .25s, box-shadow .25s, background .25s
+}
+
+.sv-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .18);
+    color: #fff
+}
+
+.sv-btn.green {
+    background: var(--sv-green);
+    border-color: var(--sv-green)
+}
+
+.sv-btn.line {
+    background: transparent;
+    color: var(--sv-green);
+    border-color: var(--sv-green)
+}
+
+.sv-btn.line:hover {
+    color: var(--sv-green)
+}
+
+/* CTA band */
+.sv-cta {
+    background: var(--sv-green);
+    color: #fff;
+    padding: 48px 0;
+    text-align: center
+}
+
+.sv-cta h2 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff
+}
+
+.sv-cta p {
+    margin: 0 0 22px;
+    color: #cfe0d3
+}
+
+.sv-cta .sv-btn {
+    margin: 6px
+}
+
+.sv-cta .sv-btn.line {
+    color: #fff;
+    border-color: #fff
+}
+
+/* enquiry form */
+.sv-formbox {
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 14px 40px rgba(23, 79, 49, .12);
+    padding: 34px;
+    border-top: 4px solid var(--sv-orange)
+}
+
+.sv-formgrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px
+}
+
+.sv-formgrid .full {
+    grid-column: 1/-1
+}
+
+.sv-formgrid label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    color: var(--sv-green);
+    margin-bottom: 6px
+}
+
+.sv-formgrid input,
+.sv-formgrid select,
+.sv-formgrid textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cfd8d1;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 15px;
+    background: #fff;
+    color: #222
+}
+
+.sv-formgrid input:focus,
+.sv-formgrid select:focus,
+.sv-formgrid textarea:focus {
+    outline: 2px solid var(--sv-orange);
+    border-color: var(--sv-orange)
+}
+
+.sv-formgrid textarea {
+    min-height: 110px;
+    resize: vertical
+}
+
+.sv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px
+}
+
+.sv-status {
+    margin-top: 14px;
+    font-size: 14px;
+    color: var(--sv-green);
+    min-height: 20px;
+    font-weight: 600
+}
+
+.sv-note {
+    font-size: 12.5px;
+    color: #6b776e;
+    margin-top: 10px;
+    line-height: 1.6
+}
+
+/* contact cards */
+.sv-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px
+}
+
+.sv-card {
+    background: #fff;
+    border: 1px solid #e3e9e4;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .04);
+    transition: transform .3s, box-shadow .3s
+}
+
+.sv-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(23, 79, 49, .14)
+}
+
+.sv-card i {
+    display: flex;
+    width: 52px;
+    height: 52px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: #fff1ec;
+    color: var(--sv-orange);
+    align-items: center;
+    justify-content: center;
+    font-size: 20px
+}
+
+.sv-card h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--sv-green)
+}
+
+.sv-card p,
+.sv-card a {
+    margin: 0;
+    font-size: 14px;
+    color: #44514a;
+    line-height: 1.6;
+    word-break: break-word;
+    text-decoration: none
+}
+
+.sv-social {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px
+}
+
+.sv-social a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--sv-green);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background .25s, transform .25s
+}
+
+.sv-social a:hover {
+    background: var(--sv-orange);
+    transform: translateY(-3px)
+}
+
+.sv-map {
+    border: 0;
+    width: 100%;
+    height: 340px;
+    border-radius: 12px;
+    margin-top: 26px
+}
+
+.sv-two {
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 30px;
+    align-items: start
+}
+
+/* gallery */
+.sv-filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 26px
+}
+
+.sv-filter button {
+    border: 2px solid var(--sv-green);
+    background: #fff;
+    color: var(--sv-green);
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer
+}
+
+.sv-filter button.on {
+    background: var(--sv-green);
+    color: #fff
+}
+
+.sv-gallery {
+    column-count: 3;
+    column-gap: 16px
+}
+
+.sv-gallery a {
+    display: block;
+    margin: 0 0 16px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    break-inside: avoid;
+    background: #eef2ec;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .08)
+}
+
+.sv-gallery img {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform .6s ease
+}
+
+.sv-gallery a:hover img {
+    transform: scale(1.05)
+}
+
+.sv-gallery a::after {
+    content: "\f00e";
+    font-family: FontAwesome, "Font Awesome 6 Free";
+    font-weight: 900;
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: rgba(245, 104, 69, .95);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity .3s
+}
+
+.sv-gallery a:hover::after {
+    opacity: 1
+}
+
+.sv-video {
+    max-width: 380px;
+    margin: 0 auto;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, .2)
+}
+
+.sv-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 80vh
+}
+
+.sv-lb {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    background: rgba(5, 15, 10, .94);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 16px
+}
+
+.sv-lb.open {
+    display: flex
+}
+
+.sv-lb img {
+    max-width: 92vw;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 6px
+}
+
+.sv-lb p {
+    color: #dfe9e2;
+    font-size: 14px;
+    margin: 12px 0 0;
+    text-align: center
+}
+
+.sv-lb button {
+    position: absolute;
+    border: 0;
+    background: rgba(255, 255, 255, .14);
+    color: #fff;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer
+}
+
+.sv-lb-x {
+    top: 16px;
+    right: 16px
+}
+
+.sv-lb-p {
+    left: 14px;
+    top: 50%
+}
+
+.sv-lb-n {
+    right: 14px;
+    top: 50%
+}
+
+/* blog */
+.sv-posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px
+}
+
+.sv-post {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .07)
+}
+
+.sv-post img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover
+}
+
+.sv-post div {
+    padding: 22px
+}
+
+.sv-post h3 {
+    margin: 0 0 8px;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--sv-green)
+}
+
+.sv-post p {
+    font-size: 14.5px;
+    line-height: 1.75;
+    color: #4a574f;
+    margin: 0 0 10px
+}
+
+.sv-post summary {
+    cursor: pointer;
+    color: var(--sv-orange);
+    font-weight: 700;
+    font-size: 14px
+}
+
+.sv-text {
+    max-width: 860px;
+    margin: 0 auto;
+    color: #44514a;
+    line-height: 1.85;
+    font-size: 16px
+}
+
+/* reveal animations */
+.js .sv-rv {
+    opacity: 0;
+    transform: translateY(26px);
+    transition: opacity .7s ease, transform .7s ease
+}
+
+.js .sv-rv.in {
+    opacity: 1;
+    transform: none
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .js .sv-rv {
+        opacity: 1;
+        transform: none;
+        transition: none
+    }
+
+    * {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important
+    }
+}
+
+@media (max-width:991px) {
+    .sv-two {
+        grid-template-columns: 1fr
+    }
+
+    .sv-gallery {
+        column-count: 2
+    }
+
+    .sv-banner h1 {
+        font-size: 32px
+    }
+}
+
+@media (max-width:600px) {
+    .sv-section {
+        padding: 48px 0
+    }
+
+    .sv-head h2 {
+        font-size: 26px
+    }
+
+    .sv-banner {
+        padding: 52px 16px 46px
+    }
+
+    .sv-banner h1 {
+        font-size: 26px
+    }
+
+    .sv-formbox {
+        padding: 20px 16px
+    }
+
+    .sv-formgrid {
+        grid-template-columns: 1fr
+    }
+
+    .sv-gallery {
+        column-count: 2;
+        column-gap: 10px
+    }
+
+    .sv-gallery a {
+        margin-bottom: 10px
+    }
+
+    .sv-actions .sv-btn {
+        width: 100%;
+        text-align: center
+    }
+
+    .sv-cta h2 {
+        font-size: 22px
+    }
+
+    .nev-logo svg {
+        width: 170px
+    }
+
+    .sv-lb-p,
+    .sv-lb-n {
+        top: auto;
+        bottom: 18px
+    }
+
+    .sv-map {
+        height: 260px
+    }
+
+    body {
+        padding-bottom: 64px
+    }
+}
+
+.sv-fbbox {
+    height: auto !important;
+    padding: 16px;
+    background: rgba(255, 255, 255, .06);
+    border-radius: 10px
+}
+
+.sv-fbbox p {
+    color: #cfd8c9;
+    font-size: 13px;
+    margin: 0 0 10px
+}
+
+.sv-fbbox a {
+    display: inline-block;
+    margin: 0 8px 8px 0;
+    padding: 8px 14px;
+    border-radius: 6px;
+    background: #f56845;
+    color: #fff !important;
+    font-weight: 700;
+    font-size: 13px;
+    text-decoration: none
+}
+
+.nv-facebook-box.sv-fbbox {
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: visible !important;
+    aspect-ratio: auto !important
+}
+
+/* ===== styles/site.css ke END me ye paste karo ===== */
+
+.nev-logo .brand-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.nev-logo .brand-logo {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.nev-logo .brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.nev-logo .brand-name {
+    font-family: Montserrat, Arial, sans-serif;
+    font-weight: 800;
+    font-size: 28px;
+    letter-spacing: 1px;
+    color: #174f31;
+}
+
+.nev-logo .brand-sub {
+    font-family: Montserrat, Arial, sans-serif;
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 2px;
+    color: #f56845;
+    margin-top: 4px;
+}
+
+/* Mobile par thoda chhota */
+@media (max-width: 575px) {
+    .nev-logo .brand-logo { width: 46px; height: 46px; }
+    .nev-logo .brand-name { font-size: 22px; }
+    .nev-logo .brand-sub  { font-size: 8.5px; letter-spacing: 1.4px; }
+}
